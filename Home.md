@@ -10,13 +10,3 @@ Since the RMS is following the Netflix microservice architecture it uses Eureka 
 
 Eureka uses a RESTful(Representational State Transfer) API. The primary objective is locating services to exercise load balancing in middle-tier servers. Eureka also comes with a Java-based client component called the Eureka Client which enables interactions with the service (Eureka Server). The client also has built-in features such as a load balancer and a round-robin load balancer.
 
-## See Others: 
-* [RMS - Meta](https://github.com/connell1912/rms-meta/wiki)
-* [RMS - UI](https://github.com/connell1912/rms-ui/wiki)
-* [RMS - Gateway - Service](https://github.com/connell1912/rms-gateway-service/wiki)
-* [RMS - Config - Service](https://github.com/connell1912/rms-config-service/wiki)
-* [RMS - Mail - Service](https://github.com/connell1912/rms-mail-service/wiki)
-* [RMS - Employee - Service](https://github.com/connell1912/rms-employee-service/wiki)
-* [RMS - Batch - Service](https://github.com/connell1912/rms-batch-service/wiki)
-* [RMS - Work - Order - Service](https://github.com/connell1912/rms-work-order-service/wiki)
-* [RMS - Campus - Service](https://github.com/connell1912/rms-campus-service/wiki)
