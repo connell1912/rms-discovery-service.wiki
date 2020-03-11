@@ -3,8 +3,12 @@
 2. [How it works](#How-it-works)
 
 # What is RMS Discovery Service
+Since the RMS is following the Netflix microservice architecture it uses Eureka as its service discovery. Also known as a service registry it enables an microservices to register themselves for discovery of other services.
 
 # How it works
+![Eureka](https://cdn.discordapp.com/attachments/686602349652738048/687309057316487274/unknown.png)
+
+Eureka is REST (Representational State Transfer) web service is is mainly used for locating services to exercise load balancing in middle-tier servers. Eureka also comes with a Java-based client component called the Eureka Client which enables interactions with the service. The client also has built-in features such as a load balancer and a round-robin load balancer.
 
 ## See Others: 
 * [RMS - Meta](https://github.com/connell1912/rms-meta/wiki)
